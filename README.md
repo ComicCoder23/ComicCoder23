@@ -1,4 +1,4 @@
-<!-- Author: Codex (GPT-5, local) · Lane: local · Date: 2026-10-18 -->
+<!-- Author: Codex (GPT-6, local) · Lane: local · Date: 2026-12-11 -->
 
 <p align="center">
   <img src="./assets/alan-circuit-banner.svg" alt="ComicCoder23 and Alan App Labs over an electric-blue circuit grid with pink, yellow and green signal trails and liquid-silver pellets." width="100%" />
@@ -9,11 +9,36 @@
 </p>
 
 <h1 align="center">⌁ ComicCoder23</h1>
-<p align="center"><strong>Alan App Labs · build / automate / create / repeat</strong></p>
+<p align="center"><strong>Alan App Labs · small tools for actual jobs</strong></p>
 
-I'm Alan, in Kirkintilloch. Customer service since 2004, HNC Computing, now moving into first-line IT support — building practical local-first tools in public as <strong>ComicCoder23</strong>.
+I'm Alan, in Kirkintilloch. I came to tech through customer service, a computing course, and the usual experience of being the person people ask when a computer starts acting weird.
 
-## Signal deck — the kit I use hands-on
+I build small tools for jobs that usually get handled with too many tabs, scribbled notes, and a bit of guesswork. Real problem first. Software after.
+
+## On the bench
+
+### PC Health Check Kit
+
+[Open the guide](https://comiccoder23.github.io/pc-health-check-kit/) · [see the code](https://github.com/ComicCoder23/pc-health-check-kit)
+
+Five audit-only PowerShell checks and a plain-English run card for a slow Windows PC. It looks first, reports what it finds, and leaves the judgement to the person at the keyboard.
+
+## Shipped work
+
+### Look Up
+
+[Use it](https://comiccoder23.github.io/lookup/) · [see the code](https://github.com/ComicCoder23/lookup)
+
+A one-file eclipse companion made for 12 August 2026. Put in a town and it works out the timings, then checks the sky nearby when cloud cover gets in the way.
+
+## How I build
+
+- Look first. Change the smallest thing that solves the problem.
+- Keep the record somewhere a human can read.
+- If the old machine cannot run it, it is not ready.
+
+<details>
+<summary><strong>Stack and operator kit</strong> — open for the tools I use hands-on</summary>
 
 <p align="center"><strong>Build</strong></p>
 <p align="center">
@@ -52,43 +77,13 @@ I'm Alan, in Kirkintilloch. Customer service since 2004, HNC Computing, now movi
   <a href="https://www.figma.com/" title="Figma — interface ideas and design context"><img src="https://skillicons.dev/icons?i=figma" height="48" alt="Figma" /></a>
 </p>
 
-<p align="center"><sub>Hover an icon for its quick description; tap/click opens the official tool. The key below stays readable on mobile and with assistive technology.</sub></p>
+<p align="center"><sub>Hover an icon for a quick description. On mobile, tap one to open its official site.</sub></p>
 
-| Signal | Hands-on role |
-|---|---|
-| Build | JavaScript, TypeScript, HTML, CSS, React, Node.js, Vite, Tailwind CSS and WebAssembly |
-| Ship, data &amp; automation | Git, GitHub, GitHub Actions, Docker, PostgreSQL, Supabase, VS Code and PowerShell |
-| Operator stack | Obsidian, Notion, Airtable, Linux, Linux Mint, Tailscale, Windows / Remote Desktop Connection and Figma |
-
-## The operating idea
-
-**Local-first. Free-first. Own the connections.** No middleware rent, no data shipped to someone else's cloud. Everything runs on a 2012-era machine with 12GB of RAM — if it works here, it works anywhere.
-
-## Latest build — Look Up
-
-**[Use it → comiccoder23.github.io/lookup](https://comiccoder23.github.io/lookup/)** · [source](https://github.com/ComicCoder23/lookup)
-
-An eclipse companion for 12 August 2026, built and shipped from a phone the day before the eclipse. Type your town and it computes your times to the second from your own coordinates — Meeus solar theory, verified against sixteen published city timings to within seven seconds — then talks you through the whole event with your phone in your pocket. Forecast says clouds? It checks the sky in every direction around you and points you at the nearest gap, by car or bus. One HTML file on GitHub Pages. No tracking, no signup, no app store — open it once and "Add to Home screen" installs it like an app. Honest exit codes, but for the sky.
-
-## Now building
-
-| Project | What it is |
-|---|---|
-| [memory-city](https://github.com/ComicCoder23/memory-city) | Ops tooling for local AI-agent memory — provably read-only archive search, healthchecks that can actually fail, smoke tests that clean up after themselves |
-| Agent control tower | One pane of glass for a multi-agent studio: lanes, work queue, port registry, live vitals — JSON truth, regenerated views |
-| A comedy app | In build. A mysterious stage manager may or may not be involved. 🎭 |
-
-## House rules (the code kind)
-
-1. **Honest exit codes.** A tool that can't do its job says so loudly. Most of my tooling exists because of tools that lied politely.
-2. **If it isn't registered, it doesn't exist.** State lives in files you can read, not in anyone's head.
-3. **The demo machine is the real machine.** No cloud-shaped excuses.
-4. **One day at a time ships more than one big push.** True in recovery, true in git.
+</details>
 
 ## Elsewhere
 
-- 🐦 [@ComicCoder23](https://x.com/ComicCoder23) — build log & operator notes
-- ☕ [ko-fi.com/comiccoder23](https://ko-fi.com/comiccoder23) — the tip jar, entirely optional
-- ⭐ Best way to support the work: star it, fork it, break it, tell me what broke
+- [@ComicCoder23](https://x.com/ComicCoder23) — build notes and operator chatter
+- [ko-fi.com/comiccoder23](https://ko-fi.com/comiccoder23) — optional tip jar
 
-*Built with a crew of AI agents and one stubborn human. The human writes the jokes.*
+*Built with AI agents and one stubborn human. The human writes the jokes.*
